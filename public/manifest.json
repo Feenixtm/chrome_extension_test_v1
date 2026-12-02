@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Chrome Extension Test",
+    "version": "1.0",
+    "description": "Please work please",
+    "action": {
+        "default_popup": "index.html"
+    },
+    "permissions": [
+        "storage"
+    ]
+}
